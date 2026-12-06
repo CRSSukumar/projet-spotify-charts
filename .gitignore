@@ -1,0 +1,8 @@
+# Données trop lourdes pour GitHub (à télécharger, voir README)
+data/raw/
+data/processed/
+
+# Fichiers temporaires Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.tmp
