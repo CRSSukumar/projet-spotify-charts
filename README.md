@@ -54,3 +54,5 @@ results/                   résultats exportés par le notebook (CSV)
 | Exploration | dimensions, types, valeurs manquantes et plages de valeurs de chaque colonne |
 | Requête 1 – regroupement | les 10 artistes les plus écoutés dans le monde, année par année |
 | Second dataset | écoutes quotidiennes du Top 200 pour 1 000 habitants, par pays |
+| Requête 2 – motifs fréquents | FP-Growth : quels pays partagent les mêmes tubes (règles d'association pays → pays) |
+| Requête 3 – temporelle | prévision des écoutes mondiales hebdomadaires avec STL + ARIMA, comparée à une méthode naïve |

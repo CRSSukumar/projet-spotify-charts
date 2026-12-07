@@ -4,3 +4,5 @@ pyarrow
 geopandas
 plotly
 jupyter
+mlxtend
+statsmodels
