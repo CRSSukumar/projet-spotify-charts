@@ -40,6 +40,7 @@ Les trois dimensions du dataset :
 
 ```
 Bernard_notebook.ipynb     notebook du projet : fonctions + programme principal
+Bernard_dashboard.html     copie statique du dashboard
 data/
   raw/                     charts.csv (non versionné)
   processed/               charts.parquet, créé par le notebook (non versionné)
@@ -56,3 +57,13 @@ results/                   résultats exportés par le notebook (CSV)
 | Second dataset | écoutes quotidiennes du Top 200 pour 1 000 habitants, par pays |
 | Requête 2 – motifs fréquents | FP-Growth : quels pays partagent les mêmes tubes (règles d'association pays → pays) |
 | Requête 3 – temporelle | prévision des écoutes mondiales hebdomadaires avec STL + ARIMA, comparée à une méthode naïve |
+| Requête 4 – spatiale | K-means sur le profil musical des pays, carte des groupes, comparaison avec un DBSCAN géographique |
+| Dashboard | application Dash (un onglet par requête) et copie statique `Bernard_dashboard.html` |
+
+## Dashboard
+
+- **Version interactive** : elle se lance à la fin du programme principal du notebook
+  (http://127.0.0.1:8050 ; dans Jupyter, elle s'affiche sous la cellule).
+  Pour exécuter le notebook sans lancer le serveur, définir la variable d'environnement `RUN_DASHBOARD=0`.
+- **Version statique** : `Bernard_dashboard.html`, à ouvrir dans un navigateur. Les graphiques marchent hors
+  ligne ; seul le fond des cartes demande une connexion Internet.

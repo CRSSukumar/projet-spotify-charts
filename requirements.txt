@@ -6,3 +6,5 @@ plotly
 jupyter
 mlxtend
 statsmodels
+scikit-learn
+dash
