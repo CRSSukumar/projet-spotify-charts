@@ -41,6 +41,7 @@ Les trois dimensions du dataset :
 ```
 Bernard_notebook.ipynb     notebook du projet : fonctions + programme principal
 Bernard_dashboard.html     copie statique du dashboard
+Bernard_slides.pdf         slides de la présentation
 data/
   raw/                     charts.csv (non versionné)
   processed/               charts.parquet, créé par le notebook (non versionné)
